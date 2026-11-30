@@ -2,6 +2,10 @@
 
 Variants rules for the Game of Diplomacy, Engineer, One Chair Short, and more.
 
+## Readable Rules
+
+- [Engineer Diplomacy Rules (Markdown)](https://github.com/hapolley/Diplomacy-Variants/blob/main/Engineer_Diplomacy_Rules.md) — public readable version
+
 ## Downloads
 
 Download the HTML game rules as ZIP files:
