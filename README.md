@@ -1,6 +1,13 @@
 # Diplomacy-Variants
 
-Variants rules for the Game of Diplomacy, Engineer, One Chair Short, and more.
+Based on Engineer Diplomacy by HA Polley, various Diplomacy Variants rules!
+Engineer Diplomacy
+Diplomacy World War One
+One Chair Short Diplomacy
+Diplomacy NH 1900
+Diplomacy Defender of the Faith
+Engineer Intimate Diplomacy
+The Last Emperor
 
 ## Readable Rules
 
