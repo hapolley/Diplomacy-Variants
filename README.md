@@ -26,6 +26,7 @@ The Last Emperor
 Download the HTML game rules as ZIP files:
 
 - [Diplomacy World War One Rules (ZIP)](https://github.com/hapolley/Diplomacy-Variants/blob/main/downloads/Diplomacy_World_War_One.zip)
+- [Diplomacy NH 1900 Rules (ZIP)](https://github.com/hapolley/Diplomacy-Variants/blob/main/downloads/Diplomacy_NH_Rules.zip)
 
 *(More ZIP files can be added to the `downloads/` folder as needed.)*
 
