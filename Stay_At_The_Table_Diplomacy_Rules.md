@@ -1,55 +1,80 @@
-# Stay At The Table Diplomacy
+# Stay At The Table Diplomacy Rules
 
-*A Diplomacy variant by HA Polley*
+**How to Play:** Rules by Hugh A. Polley
 
 **Core rule:** No two players may leave the table at the same time, because private discussion is not allowed. All negotiation happens at the table.
 
 ---
 
-## 1. Order Writing (15 minutes per turn)
+## Order Writing (15 minutes per turn)
 
-- Each turn is budgeted at 1/4 hour (15 minutes). When the countdown ends, every player must submit whatever orders they have written, even if incomplete.
-- Before a player may talk, they must write out a preliminary set of orders for their country (pencil recommended) and place them face down on the table.
-- Players who have placed their orders may talk to you, but you may not reply until your own orders are face down on the table.
-- Players who are not writing orders may talk openly across the table, pass notes, or exchange treaties.
-- A player with preliminary orders in may at any time stop talking, turn their orders over, and edit them.
+Each turn is budgeted at 1/4 hour (15 minutes). When the 15-minute countdown ends, every player must submit whatever orders they have written, even if incomplete.
 
-## 2. Adjudication
+Before a player may talk, they must write out a preliminary set of orders for their country (pencil recommended) and place them face down on the table.
 
-1. When order-writing time is up, all orders are displayed and checked for legality. Illegal orders are crossed out with an **X**.
-2. Usually, the player with the most supply centers goes first, reading through their move orders. Each order is checked against the other players' orders to see whether it succeeds.
-3. A line is drawn through every order that does not succeed.
-4. Required retreats are noted, along with the areas each unit can retreat to.
-5. Each player in turn does this for their move orders until all orders have been tested and adjudicated.
+Players who have placed their orders may talk to you, but you may not reply until your own orders are face down on the table.
 
-## 3. Neutral Countries (when there are not enough players)
+Players who are not writing orders may talk openly across the table, pass notes, or exchange treaties.
 
-- In Spring and Fall, a player may **mortgage** one of their own unit's orders to submit an order for a Neutral unit instead.
-- For each Neutral unit, the order that receives more votes than every other possible order for that unit wins the bid, and the winning order is executed.
-- All units mortgaged for the **winning** order are placed in Civil Disorder (CD) for that turn.
-- Units mortgaged for **losing** orders execute their own orders as written.
+A player with preliminary orders face down may at any time stop talking, turn their orders over, and edit them.
+
+---
+
+## Diplomacy Order Adjudication
+
+When order-writing time is up, all orders are displayed and checked for legality.
+
+- All illegal unit location orders have the entire order crossed out with an **X**.
+- Illegal unit destination location orders have the destination location crossed out with an **X**.
+- Illegal attempted move orders are not converted to hold orders and can't be supported in any way.
+
+A player can not read his own orders. Usually, the orders of the player with the most supply centers are read first. Each order is checked against the other players' orders to see whether it succeeds.
+
+A line is drawn through every order that does not succeed.  
+Required retreats are noted, along with the areas each unit can retreat to.  
+This is done for each country until all player orders have been tested and adjudicated.
+
+**General Rule:** A badly written order which will result in the dislodgement of another player's unit is not executed. Otherwise, if the intent is clear, then the order is accepted.
+
+---
+
+## Neutral Countries (when there are not enough players)
+
+In Spring and Fall, a player may mortgage their own unit orders to submit an order for a Neutral unit instead.
+
+For each Neutral unit, if a specific order receives more bids than every other possible order for that unit, it wins the bid. Winning bid orders are executed and all units mortgaged for the winning order are placed in Civil Disorder (CD) for that turn.
+
+Units mortgaged for losing bids execute their mortgage orders as written.
 
 **Notation example:**
 
 ```
-CD A Bud-Gal FOR A Mos-Gal
+Austria: CD A Bud-Gal FOR A Mos-Gal, CD A Vie S Bud-Gal FOR A Mos-Gal
+Germany: CD A Ber-Sil FOR A Mos-War
 ```
 
-Army Budapest's order (Budapest to Galicia) is mortgaged to vote for the Neutral order Army Moscow to Galicia. If that Neutral order wins the bid, A Bud is placed in Civil Disorder; if it loses, A Bud moves to Galicia as ordered.
+Austria mortgages two orders for Mos-Gal, Germany one order for Mos-Sil. Thus Austria's bid is larger and wins. A Bud, A Vie are placed in Civil Disorder; Russia A Mos is ordered to Gal, German order Ber is ordered to Sil.
 
-## 4. Record Form
+---
 
-Use one Country Page per game year. Write the country and player name in the top-left corner of the page, then the year, then the player's signature, followed by the orders.
+## Paper Record Form
+
+One Country Page per game year; Country and name at the Left Corner of the Page, then Year and signature. Proper order writing on one sheet per game will allow for a complete record of the game to be filed.
+
+Before orders are written, one should list his units by location.
 
 **Example:**
 
 ```
-Russia (George Polley, the human fly)     1901     [signature]
+Russia (George Polley, the human fly)     1901  3 units   [     signature        ]
 
-Spring 1901 Orders:                 Retreats:
-  A Sev-Mos
+Spring Units Orders:                Results                 Retreats:
+  A Sev
+  A Mos
+  F StPsc
 
-Fall 1901 Orders:                   Retreats:
+Fall 1901 Orders:                   Results                 Retreats:
 
-Winter 1901:   Builds:              Removals:
+Winter 1901:  number of supply centers, minus, number of units = |+builds or -Removals|
+    Remove A Sev
 ```
