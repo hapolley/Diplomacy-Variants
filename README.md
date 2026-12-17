@@ -23,6 +23,7 @@ Stay At The Table Diplomacy
 - [Engineer Diplomacy Rules (Markdown)](https://github.com/hapolley/Diplomacy-Variants/blob/main/Engineer_Diplomacy_Rules.md) — public readable version
 - [Diplomacy NH 1900 Rules (Markdown)](https://github.com/hapolley/Diplomacy-Variants/blob/main/Diplomacy_NH_1900_Rules.md) — public readable version
 - [Stay At The Table Diplomacy Rules (Markdown)](https://github.com/hapolley/Diplomacy-Variants/blob/main/Stay_At_The_Table_Diplomacy_Rules.md) — public readable version
+- [Diplomacy Player Rating System (Markdown)](https://github.com/hapolley/Diplomacy-Variants/blob/main/Diplomacy_Player_Rating_System.md) — Horizontal and Vertical rating system with example
 
 ## Downloads
 
