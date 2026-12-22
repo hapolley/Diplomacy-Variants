@@ -1,3 +1,7 @@
+> **License Notice:** These rules are licensed under the Diplomacy-Variants Rules License (see the [LICENSE](LICENSE) file). You may use them to run a game by linking to this repository or downloading the official zip. Publishing the full rules requires prior receipt by email or mail from Hugh Polley. Commercial use requires permission. The credit section must remain unchanged.
+
+---
+
 # Diplomacy Player Rating System
 
 Many player rating systems have been devised over the years. Most fail either as long-term skill rating systems or as accurate measures of a player’s current skill.
