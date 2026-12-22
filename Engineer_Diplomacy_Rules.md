@@ -1,3 +1,7 @@
+> **License Notice:** These rules are licensed under the Diplomacy-Variants Rules License (see the [LICENSE](LICENSE) file). You may use them to run a game by linking to this repository or downloading the official zip. Publishing the full rules requires prior receipt by email or mail from Hugh Polley. Commercial use requires permission. The credit section must remain unchanged.
+
+---
+
 # Engineer Diplomacy Rules
 *(ENGINEER_DIPLOMACY_RULES 2013-01-15)*
 
