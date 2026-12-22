@@ -2,39 +2,48 @@
 
 Based on Engineer Diplomacy by HA Polley, various Diplomacy Variants rules!
 
-Engineer Diplomacy
+This repository holds rules and materials for several Diplomacy variants. See the [LICENSE](LICENSE) file for the terms under which you may use the rules.
 
-Diplomacy World War One
+## Variants
 
-One Chair Short Diplomacy
+### Engineer Diplomacy
+Adds Engineer and Prison units, long-range Fighter units that can cut supports, railroad movement, civil-disorder bidding for neutral units, and optional Empire/Partnership rules.  
+[Read the rules](Engineer_Diplomacy_Rules.md)
 
-Diplomacy NH 1900
+### Diplomacy World War One
+A World War One historical setting. Full rules are available as a downloadable HTML zip.  
+[Download ZIP](downloads/Diplomacy_World_War_One.zip)
 
-Diplomacy Defender of the Faith
+### One Chair Short Diplomacy
+Designed for fewer than seven players. Players rotate countries every two years along a fixed Country Control Bar; at least one country is always neutral and can be ordered by bidding. Helps new players experience more than one power.  
+[Read the rules](One_Chair_Short_Diplomacy_Rules.md)
 
-Engineer Intimate Diplomacy
+### Diplomacy NH 1900
+Nuclear Holocaust variant set on an alternate 1900 Earth. All supply centers are city-states. Players build and fire missiles (nukes or interceptors). Nuked land areas become impassable. Includes empire rules and a superpower ending.  
+[Read the rules](Diplomacy_NH_1900_Rules.md) · [Download ZIP](downloads/Diplomacy_NH_Rules.zip)
 
-The Last Emperor
+### Diplomacy Defender of the Faith
+Listed variant. Rules not yet added to the repository.
 
-Stay At The Table Diplomacy
+### Engineer Intimate Diplomacy
+Intimate Diplomacy combined with Engineer rules. Rules available as a downloadable zip.  
+[Download ZIP](downloads/engineered_intimate_diplomacy.zip)
 
-## Readable Rules
+### The Last Emperor
+Listed variant. Rules not yet added to the repository.
 
-- [Engineer Diplomacy Rules (Markdown)](https://github.com/hapolley/Diplomacy-Variants/blob/main/Engineer_Diplomacy_Rules.md) — public readable version
-- [Diplomacy NH 1900 Rules (Markdown)](https://github.com/hapolley/Diplomacy-Variants/blob/main/Diplomacy_NH_1900_Rules.md) — public readable version
-- [Stay At The Table Diplomacy Rules (Markdown)](https://github.com/hapolley/Diplomacy-Variants/blob/main/Stay_At_The_Table_Diplomacy_Rules.md) — public readable version
-- [One Chair Short Diplomacy Rules (Markdown)](https://github.com/hapolley/Diplomacy-Variants/blob/main/One_Chair_Short_Diplomacy_Rules.md) — public readable version
-- [Diplomacy Player Rating System (Markdown)](https://github.com/hapolley/Diplomacy-Variants/blob/main/Diplomacy_Player_Rating_System.md) — Horizontal and Vertical rating system with example
+### Stay At The Table Diplomacy
+Face-to-face focused rules. All negotiation happens at the table; no private discussions. Players write preliminary orders before talking, turns are timed (15 minutes), and no two players may leave the table at the same time.  
+[Read the rules](Stay_At_The_Table_Diplomacy_Rules.md)
+
+## Other Materials
+
+- [Diplomacy Player Rating System](Diplomacy_Player_Rating_System.md) — Horizontal and Vertical rating system with example.
 
 ## Downloads
 
-Download the HTML game rules as ZIP files:
+Additional HTML rule packs are stored in the `downloads/` folder.
 
-- [Diplomacy World War One Rules (ZIP)](https://github.com/hapolley/Diplomacy-Variants/blob/main/downloads/Diplomacy_World_War_One.zip)
-- [Diplomacy NH 1900 Rules (ZIP)](https://github.com/hapolley/Diplomacy-Variants/blob/main/downloads/Diplomacy_NH_Rules.zip)
+---
 
-*(More ZIP files can be added to the `downloads/` folder as needed.)*
-
-## About
-
-This repository holds rules and materials for Diplomacy variants.
+*Rules by Hugh Polley (HA Polley).*
