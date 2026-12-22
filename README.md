@@ -30,9 +30,6 @@ Islamic powers (Carthage and Turkey) can create anchored units and half-power mi
 Intimate Diplomacy combined with Engineer rules. Rules available as a downloadable zip.  
 [Download ZIP](downloads/engineered_intimate_diplomacy.zip)
 
-### The Last Emperor
-Listed variant. Rules not yet added to the repository.
-
 ### Stay At The Table Diplomacy
 Face-to-face focused rules. All negotiation happens at the table; no private discussions. Players write preliminary orders before talking, turns are timed (15 minutes), and no two players may leave the table at the same time.  
 [Read the rules](Stay_At_The_Table_Diplomacy_Rules.md)
