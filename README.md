@@ -23,7 +23,8 @@ Nuclear Holocaust variant set on an alternate 1900 Earth. All supply centers are
 [Read the rules](Diplomacy_NH_1900_Rules.md) · [Download ZIP](downloads/Diplomacy_NH_Rules.zip)
 
 ### Diplomacy Defender of the Faith
-Listed variant. Rules not yet added to the repository.
+Islamic powers (Carthage and Turkey) can create anchored units and half-power migrant armies that may build Mosques on supply centers. Carthage consists of Tunis, Portugal, and Spain. Optional GM control of Italy and/or France.  
+[Read the rules](Defender_of_the_Faith_Rules.md)
 
 ### Engineer Intimate Diplomacy
 Intimate Diplomacy combined with Engineer rules. Rules available as a downloadable zip.  
