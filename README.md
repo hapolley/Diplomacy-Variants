@@ -11,7 +11,7 @@ Adds Engineer and Prison units, long-range Fighter units that can cut supports, 
 [Read the rules](Engineer_Diplomacy_Rules.md)
 
 ### Diplomacy World War One
-A World War One historical setting. Full rules are available as a downloadable HTML zip.  
+An alternate-Earth World War setting (WW1 technology level) with 17 religiously backed powers. Combines Engineer Diplomacy units with Partnership, Madman/Civil Disorder, War & Peace declarations, a United Nations that can impose peace and sanctions, and Empire rules. Uses a clear World War 2-style map.  
 [Download ZIP](downloads/Diplomacy_World_War_One.zip)
 
 ### One Chair Short Diplomacy
